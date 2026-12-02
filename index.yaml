@@ -1476,6 +1476,19 @@ entries:
     version: 0.1.0
   platform-access:
   - apiVersion: v2
+    created: "2026-12-02T15:46:06.285034966Z"
+    description: Gateway access policy for one tenant component (countries, IP allowlist,
+      basic auth on Envoy Gateway).
+    digest: b73e4ee84bae64d26ff2d7c40997cd87304b5594c7e0faf9ee949e3ea1e278e1
+    home: https://github.com/B-V-Analytics/cct-infra
+    maintainers:
+    - name: NilsB98
+    name: platform-access
+    type: application
+    urls:
+    - https://github.com/B-V-Analytics/helm-charts/releases/download/platform-access-0.2.0/platform-access-0.2.0.tgz
+    version: 0.2.0
+  - apiVersion: v2
     created: "2026-11-02T12:27:10.770136062Z"
     description: Gateway access policy for one tenant component (countries, IP allowlist,
       basic auth on Envoy Gateway).
@@ -1919,4 +1932,4 @@ entries:
     urls:
     - https://github.com/B-V-Analytics/helm-charts/releases/download/sprintcast-0.6.0/sprintcast-0.6.0.tgz
     version: 0.6.0
-generated: "2026-11-27T07:31:00.691622841Z"
+generated: "2026-12-02T15:46:06.285298721Z"
