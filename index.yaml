@@ -1503,6 +1503,19 @@ entries:
     version: 0.1.0
   platform-app:
   - apiVersion: v2
+    created: "2026-12-09T19:34:35.715120776Z"
+    description: Generic chart for simple platform apps (Deployment, Service, HTTPRoute,
+      bindings wired in).
+    digest: 7cede1f06c3f25e0a62de6e10f32121570c09884df868425b6e4d65f384febcd
+    home: https://github.com/B-V-Analytics/cct-infra
+    maintainers:
+    - name: NilsB98
+    name: platform-app
+    type: application
+    urls:
+    - https://github.com/B-V-Analytics/helm-charts/releases/download/platform-app-0.4.0/platform-app-0.4.0.tgz
+    version: 0.4.0
+  - apiVersion: v2
     created: "2026-11-16T15:56:38.171175571Z"
     description: Generic chart for simple platform apps (Deployment, Service, HTTPRoute,
       bindings wired in).
@@ -1949,4 +1962,4 @@ entries:
     urls:
     - https://github.com/B-V-Analytics/helm-charts/releases/download/sprintcast-0.6.0/sprintcast-0.6.0.tgz
     version: 0.6.0
-generated: "2026-12-03T10:37:36.250786342Z"
+generated: "2026-12-09T19:34:35.715549053Z"
