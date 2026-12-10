@@ -1672,6 +1672,19 @@ entries:
     version: 0.1.0
   platform-postgres:
   - apiVersion: v2
+    created: "2026-12-10T23:16:45.958638875Z"
+    description: Platform-managed PostgreSQL for one tenant (CNPG Cluster, databases,
+      credentials, backups).
+    digest: 4810047a7287eb05a78c691526a4a9ee0414598cbcece7acc9590aa097ef427d
+    home: https://github.com/B-V-Analytics/cct-infra
+    maintainers:
+    - name: NilsB98
+    name: platform-postgres
+    type: application
+    urls:
+    - https://github.com/B-V-Analytics/helm-charts/releases/download/platform-postgres-0.3.0/platform-postgres-0.3.0.tgz
+    version: 0.3.0
+  - apiVersion: v2
     created: "2026-11-07T12:31:47.401182707Z"
     description: Platform-managed PostgreSQL for one tenant (CNPG Cluster, databases,
       credentials, backups).
@@ -1975,4 +1988,4 @@ entries:
     urls:
     - https://github.com/B-V-Analytics/helm-charts/releases/download/sprintcast-0.6.0/sprintcast-0.6.0.tgz
     version: 0.6.0
-generated: "2026-12-09T20:31:16.794558522Z"
+generated: "2026-12-10T23:16:45.958854401Z"
