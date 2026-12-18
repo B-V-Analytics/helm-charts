@@ -1503,6 +1503,19 @@ entries:
     version: 0.1.0
   platform-app:
   - apiVersion: v2
+    created: "2026-12-18T10:58:18.041964121Z"
+    description: Generic chart for simple platform apps (Deployment, Service, HTTPRoute,
+      bindings wired in).
+    digest: b928b730f2134b9ad854a0cc7b96a9a404a0bac8c93c3e32f70c2a31820e75ea
+    home: https://github.com/B-V-Analytics/cct-infra
+    maintainers:
+    - name: NilsB98
+    name: platform-app
+    type: application
+    urls:
+    - https://github.com/B-V-Analytics/helm-charts/releases/download/platform-app-0.7.0/platform-app-0.7.0.tgz
+    version: 0.7.0
+  - apiVersion: v2
     created: "2026-12-10T23:51:07.901990768Z"
     description: Generic chart for simple platform apps (Deployment, Service, HTTPRoute,
       bindings wired in).
@@ -1594,6 +1607,23 @@ entries:
     - https://github.com/B-V-Analytics/helm-charts/releases/download/platform-app-0.1.0/platform-app-0.1.0.tgz
     version: 0.1.0
   platform-keycloak:
+  - apiVersion: v2
+    created: "2026-12-18T10:58:18.39172831Z"
+    dependencies:
+    - name: keycloakx
+      repository: https://codecentric.github.io/helm-charts
+      version: 7.4.0
+    description: Platform-managed Keycloak for one tenant (codecentric keycloakx +
+      route, credentials, bindings).
+    digest: b6d8d5327f881aa34b539dd3ba96a356679c4e9aed716ba2d993cfaf51f50695
+    home: https://github.com/B-V-Analytics/cct-infra
+    maintainers:
+    - name: NilsB98
+    name: platform-keycloak
+    type: application
+    urls:
+    - https://github.com/B-V-Analytics/helm-charts/releases/download/platform-keycloak-0.2.5/platform-keycloak-0.2.5.tgz
+    version: 0.2.5
   - apiVersion: v2
     created: "2026-12-17T11:54:41.571591267Z"
     dependencies:
@@ -1903,6 +1933,23 @@ entries:
     version: 0.1.0
   platform-valkey:
   - apiVersion: v2
+    created: "2026-12-18T10:58:18.784290051Z"
+    dependencies:
+    - name: valkey
+      repository: https://valkey.io/valkey-helm/
+      version: 1.1.1
+    description: Platform-managed Valkey for one tenant (valkey-io chart + generated
+      password and binding).
+    digest: 6e64dfdcc377d88e0617f8c724f2ad752b76e487377aa42bc6a84a17214ee739
+    home: https://github.com/B-V-Analytics/cct-infra
+    maintainers:
+    - name: NilsB98
+    name: platform-valkey
+    type: application
+    urls:
+    - https://github.com/B-V-Analytics/helm-charts/releases/download/platform-valkey-0.2.0/platform-valkey-0.2.0.tgz
+    version: 0.2.0
+  - apiVersion: v2
     created: "2026-12-17T09:07:38.198949216Z"
     dependencies:
     - name: valkey
@@ -2078,4 +2125,4 @@ entries:
     urls:
     - https://github.com/B-V-Analytics/helm-charts/releases/download/sprintcast-0.6.0/sprintcast-0.6.0.tgz
     version: 0.6.0
-generated: "2026-12-17T11:54:41.572011686Z"
+generated: "2026-12-18T10:58:18.784632603Z"
