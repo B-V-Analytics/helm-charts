@@ -4,7 +4,7 @@
 
 A Helm chart to deploy frontend, backend and database of the crypto crime tracker.
 
-**Homepage:** <https://github.com/B-V-Analytics/cct-infra>
+**Homepage:** <https://github.com/B-V-Analytics/bv-infra>
 
 ## Maintainers
 
