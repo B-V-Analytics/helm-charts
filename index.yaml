@@ -1608,6 +1608,23 @@ entries:
     version: 0.1.0
   platform-keycloak:
   - apiVersion: v2
+    created: "2026-12-29T08:35:01.481521803Z"
+    dependencies:
+    - name: keycloakx
+      repository: https://codecentric.github.io/helm-charts
+      version: 7.4.1
+    description: Platform-managed Keycloak for one tenant (codecentric keycloakx +
+      route, credentials, bindings).
+    digest: 4d9149d01c612e64d1684729a315abd610c289678e73a5fe46f0fbd2215f1656
+    home: https://github.com/B-V-Analytics/bv-infra
+    maintainers:
+    - name: NilsB98
+    name: platform-keycloak
+    type: application
+    urls:
+    - https://github.com/B-V-Analytics/helm-charts/releases/download/platform-keycloak-0.2.8/platform-keycloak-0.2.8.tgz
+    version: 0.2.8
+  - apiVersion: v2
     created: "2026-12-22T06:45:29.551416277Z"
     dependencies:
     - name: keycloakx
@@ -2198,4 +2215,4 @@ entries:
     urls:
     - https://github.com/B-V-Analytics/helm-charts/releases/download/sprintcast-0.6.0/sprintcast-0.6.0.tgz
     version: 0.6.0
-generated: "2026-12-22T11:54:36.466365777Z"
+generated: "2026-12-29T08:35:01.481705969Z"
