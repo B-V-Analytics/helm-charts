@@ -1476,6 +1476,19 @@ entries:
     version: 0.1.0
   platform-access:
   - apiVersion: v2
+    created: "2026-12-29T09:30:19.027845349Z"
+    description: Gateway access policy for one tenant component (countries, IP allowlist,
+      basic auth on Envoy Gateway).
+    digest: c4c4339681fe5d52fbba5e9f96ae041b00af73558d022ca5cbff011fbb724404
+    home: https://github.com/B-V-Analytics/bv-infra
+    maintainers:
+    - name: NilsB98
+    name: platform-access
+    type: application
+    urls:
+    - https://github.com/B-V-Analytics/helm-charts/releases/download/platform-access-0.3.0/platform-access-0.3.0.tgz
+    version: 0.3.0
+  - apiVersion: v2
     created: "2026-12-02T15:46:06.285034966Z"
     description: Gateway access policy for one tenant component (countries, IP allowlist,
       basic auth on Envoy Gateway).
@@ -2215,4 +2228,4 @@ entries:
     urls:
     - https://github.com/B-V-Analytics/helm-charts/releases/download/sprintcast-0.6.0/sprintcast-0.6.0.tgz
     version: 0.6.0
-generated: "2026-12-29T08:35:01.481705969Z"
+generated: "2026-12-29T09:30:19.028253855Z"
